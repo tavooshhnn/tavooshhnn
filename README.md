@@ -1,7 +1,9 @@
 ## Hola 👋
 
 :computer: **Ing en sistemas en el museo Yancuic**
-:pencil: **Desarollo proyectos**
+
+:pencil: **IoT, redes, IA java**
+
 :oncoming_automobile: **Versita**
 
 ### Contacto
